@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekomendasi Outfit - Smart Fashion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-brand">
+                <span class="brand-icon">👗</span>
+                <span class="brand-text">Smart Fashion</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rekomendasi.html" class="active">Rekomendasi</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <section class="recommendation-section">
+            <div class="recommendation-header">
+                <h1 class="page-title">Form Rekomendasi Outfit</h1>
+                <p class="page-subtitle">Isi form di bawah ini untuk mendapatkan rekomendasi outfit terbaik</p>
+            </div>
+
+            <div class="recommendation-content">
+                <!-- Form Section -->
+                <div class="form-container">
+                    <form id="recommendationForm" class="recommendation-form">
+                        <div class="form-group">
+                            <label for="warnaKulit" class="form-label">
+                                <span class="label-icon">🎨</span>
+                                Warna Kulit
+                            </label>
+                            <select id="warnaKulit" name="warnaKulit" class="form-select" required>
+                                <option value="">Pilih warna kulit...</option>
+                                <option value="putih">Putih</option>
+                                <option value="sawo-matang">Sawo Matang</option>
+                                <option value="coklat">Coklat</option>
+                                <option value="gelap">Gelap</option>
+                            </select>
+                            <div class="form-hint">Pilih warna kulit yang paling mendekati</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="style" class="form-label">
+                                <span class="label-icon">✨</span>
+                                Style Favorit
+                            </label>
+                            <select id="style" name="style" class="form-select" required>
+                                <option value="">Pilih style...</option>
+                                <option value="casual">Casual</option>
+                                <option value="formal">Formal</option>
+                                <option value="streetwear">Streetwear</option>
+                                <option value="elegant">Elegant</option>
+                                <option value="bohemian">Bohemian</option>
+                            </select>
+                            <div class="form-hint">Pilih style yang paling kamu sukai</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="bodyShape" class="form-label">
+                                <span class="label-icon">👤</span>
+                                Bentuk Tubuh
+                            </label>
+                            <select id="bodyShape" name="bodyShape" class="form-select">
+                                <option value="">Pilih bentuk tubuh...</option>
+                                <option value="pear">Pear</option>
+                                <option value="rectangle">Rectangle</option>
+                                <option value="hourglass">Hourglass</option>
+                                <option value="invertedTriangle">Inverted Triangle</option>
+                                <option value="apple">Apple</option>
+                            </select>
+                            <div class="form-hint">Opsional, untuk rekomendasi yang lebih personal</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="occasion" class="form-label">
+                                <span class="label-icon">📅</span>
+                                Occasion / Acara
+                            </label>
+                            <select id="occasion" name="occasion" class="form-select">
+                                <option value="">Pilih acara...</option>
+                                <option value="hangout">Hangout</option>
+                                <option value="kampus">Kampus</option>
+                                <option value="kondangan">Kondangan</option>
+                                <option value="meeting">Meeting</option>
+                                <option value="travel">Travel</option>
+                                <option value="photoshoot">Photoshoot</option>
+                                <option value="daily">Daily Casual</option>
+                            </select>
+                            <div class="form-hint">Acara apa yang akan kamu datangi?</div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="weather" class="form-label">
+                                    <span class="label-icon">🌤️</span>
+                                    Cuaca / Suhu
+                                </label>
+                                <select id="weather" name="weather" class="form-select">
+                                    <option value="">Pilih cuaca...</option>
+                                    <option value="panas">Panas</option>
+                                    <option value="hujan">Hujan</option>
+                                    <option value="dingin">Dingin</option>
+                                    <option value="berawan">Berawan</option>
+                                </select>
+                                <div class="form-hint">Biar bahan & layering lebih pas</div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mood" class="form-label">
+                                    <span class="label-icon">💖</span>
+                                    Mood Kamu Hari Ini
+                                </label>
+                                <select id="mood" name="mood" class="form-select">
+                                    <option value="">Pilih mood...</option>
+                                    <option value="energetic">Energetic</option>
+                                    <option value="calm">Calm</option>
+                                    <option value="bold">Bold</option>
+                                    <option value="elegant">Elegant</option>
+                                    <option value="minimalist">Minimalist</option>
+                                </select>
+                                <div class="form-hint">Supaya outfit sesuai suasana hati</div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="preferredClothing" class="form-label">
+                                <span class="label-icon">🧥</span>
+                                Jenis Pakaian Favorit
+                            </label>
+                            <select id="preferredClothing" name="preferredClothing" class="form-select">
+                                <option value="">Pilih jenis pakaian...</option>
+                                <option value="atasan">Atasan</option>
+                                <option value="bawahan">Bawahan</option>
+                                <option value="dress">Dress</option>
+                                <option value="outer">Outer</option>
+                                <option value="set">Set Outfit</option>
+                                <option value="hijab">Hijab Look</option>
+                            </select>
+                            <div class="form-hint">Kami akan memprioritaskan jenis outfit ini</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">
+                                <span class="label-icon">🎨</span>
+                                Warna Favorit Kamu
+                            </label>
+                            <div class="color-preference-group">
+                                <label class="chip-checkbox">
+                                    <input type="checkbox" name="colorPreference" value="Navy">
+                                    <span>Navy</span>
+                                </label>
+                                <label class="chip-checkbox">
+                                    <input type="checkbox" name="colorPreference" value="Ruby">
+                                    <span>Ruby</span>
+                                </label>
+                                <label class="chip-checkbox">
+                                    <input type="checkbox" name="colorPreference" value="Emerald">
+                                    <span>Emerald</span>
+                                </label>
+                                <label class="chip-checkbox">
+                                    <input type="checkbox" name="colorPreference" value="Beige">
+                                    <span>Beige</span>
+                                </label>
+                                <label class="chip-checkbox">
+                                    <input type="checkbox" name="colorPreference" value="Charcoal">
+                                    <span>Charcoal</span>
+                                </label>
+                                <label class="chip-checkbox">
+                                    <input type="checkbox" name="colorPreference" value="Pastel">
+                                    <span>Pastel</span>
+                                </label>
+                            </div>
+                            <div class="form-hint">Opsional, pilih 1–3 warna favorit untuk diprioritaskan</div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="tone" class="form-label">
+                                    <span class="label-icon">🌈</span>
+                                    Tone Warna Outfit
+                                </label>
+                                <select id="tone" name="tone" class="form-select">
+                                    <option value="">Pilih tone...</option>
+                                    <option value="bold">Bold</option>
+                                    <option value="soft">Soft / Pastel</option>
+                                    <option value="earthy">Earthy</option>
+                                    <option value="monochrome">Monochrome</option>
+                                    <option value="vibrant">Vibrant</option>
+                                </select>
+                                <div class="form-hint">Tone keseluruhan warna outfit</div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="gender" class="form-label">
+                                    <span class="label-icon">🚻</span>
+                                    Kategori Style
+                                </label>
+                                <select id="gender" name="gender" class="form-select">
+                                    <option value="">Pilih kategori...</option>
+                                    <option value="wanita">Wanita</option>
+                                    <option value="pria">Pria</option>
+                                    <option value="unisex">Unisex</option>
+                                </select>
+                                <div class="form-hint">Untuk menyesuaikan outfit yang ditampilkan</div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="budget" class="form-label">
+                                <span class="label-icon">💰</span>
+                                Budget Maksimal (Rp)
+                            </label>
+                            <input 
+                                type="number" 
+                                id="budget" 
+                                name="budget" 
+                                class="form-input" 
+                                placeholder="Contoh: 150000"
+                                min="0"
+                                required
+                            >
+                            <div class="form-hint">Masukkan budget maksimal untuk outfit</div>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            <span>Tampilkan Rekomendasi</span>
+                            <span class="btn-icon">✨</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Result Section -->
+                <div id="resultContainer" class="result-container hidden">
+                    <div class="result-header">
+                        <h2>Rekomendasi Outfit untuk Kamu</h2>
+                        <div class="result-badge">✨ AI Powered</div>
+                    </div>
+                    
+                    <div class="result-content">
+                        <div class="result-section">
+                            <h3 class="result-title">
+                                <span class="result-icon">🎨</span>
+                                Warna yang Cocok
+                            </h3>
+                            <div id="warnaResult" class="result-items"></div>
+                        </div>
+
+                        <div class="result-section">
+                            <h3 class="result-title">
+                                <span class="result-icon">👕</span>
+                                Item Pakaian
+                            </h3>
+                            <div id="itemResult" class="result-items"></div>
+                        </div>
+
+                        <div class="result-section">
+                            <h3 class="result-title">
+                                <span class="result-icon">🛍️</span>
+                                Outfit Pilihan yang Bisa Kamu Coba
+                            </h3>
+                            <div id="outfitResult" class="outfit-grid"></div>
+                        </div>
+
+                        <div class="result-section">
+                            <h3 class="result-title">
+                                <span class="result-icon">💡</span>
+                                Tips Styling
+                            </h3>
+                            <div id="tipsResult" class="result-tips"></div>
+                        </div>
+
+                        <div class="result-section">
+                            <h3 class="result-title">
+                                <span class="result-icon">🎯</span>
+                                Catatan Khusus Berdasarkan Preferensi Kamu
+                            </h3>
+                            <div id="extraResult" class="result-tips"></div>
+                        </div>
+
+                        <div class="result-section">
+                            <h3 class="result-title">
+                                <span class="result-icon">💰</span>
+                                Rekomendasi Budget
+                            </h3>
+                            <div id="budgetResult" class="result-budget"></div>
+                        </div>
+                    </div>
+
+                    <button onclick="resetForm()" class="btn-reset">
+                        <span>🔄</span>
+                        <span>Coba Lagi</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Smart Fashion Recommendation System. Dibuat dengan ❤️ untuk UAS Sistem Cerdas.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
